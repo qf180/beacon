@@ -44,8 +44,6 @@ uv run beacon --hours 24
 - [スクレイパー](../scrapers.md)
 - [MCP](../../src/mcp/README.md)
 
-## 由来とライセンス
-
-Beacon は MIT ライセンスの Horizon をもとに整えたプロジェクトです。元の著作権表示は [LICENSE](../../LICENSE) に残しています。名称、コマンド、設定の入口、文書は Beacon 向けに更新しています。
+## ライセンス
 
 ライセンスは [MIT](../../LICENSE) です。

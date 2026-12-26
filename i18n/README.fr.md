@@ -44,8 +44,6 @@ L'assistant utilise le fichier local `data/presets.json`. Il n'interroge un cata
 - [Collecteurs](../scrapers.md)
 - [MCP](../../src/mcp/README.md)
 
-## Origine et licence
-
-Beacon est adapté du projet Horizon, publié sous licence MIT. La mention de copyright d'origine est conservée dans [LICENSE](../../LICENSE). Le nom, les commandes, les points d'entrée de configuration et la documentation ont été mis à jour pour Beacon.
+## Licence
 
 Licence [MIT](../../LICENSE).

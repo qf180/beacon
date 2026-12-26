@@ -65,8 +65,6 @@ Beacon 1.0 使用 `collection`、`processing` 和 `digest`。如果配置里还�
 - 把原来的分数线写到各个处理配置。某个配置没有阈值，或阈值是 `null` 时，该配置不做分数过滤
 - 来源没有写 `profile` 时，由模型选择配置。`default_profile` 只是后备
 
-同时把命令从旧的 `horizon` 换成 `beacon`，环境变量从 `HORIZON_*` 换成 `BEACON_*`。迁移期间，程序仍会读取旧的 `HORIZON_*` 作为后备。
-
 ## 检查安装
 
 - Python 需要 3.11.5 或更高版本

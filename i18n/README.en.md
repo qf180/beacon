@@ -59,8 +59,6 @@ The wizard matches interests against the bundled `data/presets.json`. It calls a
 | [MCP](../../src/mcp/README.md) | Tools for compatible clients |
 | [Agent skill](../agent-skill.md) | Install, configure, and run Beacon with an assistant |
 
-## Origin and license
-
-Beacon is adapted from the MIT-licensed Horizon project. The original copyright notice remains in [LICENSE](../../LICENSE). This repository uses a new name, commands, configuration entry points, and documentation.
+## License
 
 Licensed under [MIT](../../LICENSE).
