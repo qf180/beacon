@@ -111,8 +111,6 @@ docker compose run --rm beacon --hours 24
 
 欢迎提交处理配置、采集器、提取器和问题修复。说明见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-## 来源与许可
-
-Beacon 在 MIT 许可的开源项目 Horizon 基础上整理而成。原版权声明保留在 [LICENSE](LICENSE) 中。本仓库使用新的项目名、命令、配置入口和文档。
+## 许可
 
 本项目使用 [MIT](LICENSE) 许可。

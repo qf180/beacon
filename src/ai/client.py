@@ -364,7 +364,6 @@ class OpenAIClient(_OpenAIChatClient):
     _BASE_URL_ENVS = {
         "ollama": (
             "BEACON_OLLAMA_BASE_URL",
-            "HORIZON_OLLAMA_BASE_URL",
             "OLLAMA_BASE_URL",
             "OLLAMA_HOST",
         ),

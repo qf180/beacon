@@ -23,7 +23,7 @@ OPERATIONS = (
 
 
 def find_checkout(explicit: str | None) -> Path:
-    requested = explicit or os.environ.get("BEACON_PATH") or os.environ.get("HORIZON_PATH")
+    requested = explicit or os.environ.get("BEACON_PATH")
     candidates = (
         [Path(requested).expanduser()]
         if requested

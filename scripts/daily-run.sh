@@ -8,7 +8,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
 LOG_PREFIX="[$(date '+%Y-%m-%d %H:%M:%S')]"
-RUN_TIMEOUT_SEC="${BEACON_RUN_TIMEOUT_SEC:-${HORIZON_RUN_TIMEOUT_SEC:-3600}}"
+RUN_TIMEOUT_SEC="${BEACON_RUN_TIMEOUT_SEC:-3600}"
 
 retry() {
     local attempt

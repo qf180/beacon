@@ -40,8 +40,6 @@ uv run beacon --hours 24
 - [采集器](../scrapers.md)
 - [MCP](../../src/mcp/README.md)
 
-## 来源与许可
-
-Beacon 在 MIT 许可的开源项目 Horizon 基础上整理而成。原版权声明保留在 [LICENSE](../../LICENSE) 中。
+## 许可
 
 本项目使用 [MIT](../../LICENSE) 许可。
